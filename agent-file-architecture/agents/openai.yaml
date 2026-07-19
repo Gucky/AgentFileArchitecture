@@ -1,0 +1,6 @@
+interface:
+  display_name: "Agent File Architecture"
+  short_description: "Keep AGENTS.md lean and focused"
+  default_prompt: "Use $agent-file-architecture to organize a lean AGENTS.md and focused agent instruction extensions."
+  icon_small: "./assets/agent-file-architecture.png"
+  icon_large: "./assets/agent-file-architecture.png"
